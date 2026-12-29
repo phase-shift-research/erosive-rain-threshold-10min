@@ -1,0 +1,28 @@
+{
+ "erosive": 1715,
+ "missed": 166,
+ "EI_share_missed": 0.04318441810150572,
+ "EI_share_small_erosive": 0.08116457426670465,
+ "count_share_missed": 0.0967930029154519,
+ "threshold": {
+  "chosen_on_even_stations_mm": 6.67,
+  "test_odd_chosen": {
+   "miss": 8,
+   "false": 10,
+   "erosive": 953,
+   "ratio": 0.01888772298006296
+  },
+  "test_odd_847": {
+   "miss": 89,
+   "false": 0,
+   "erosive": 953,
+   "ratio": 0.09338929695697797
+  },
+  "test_odd_635": {
+   "miss": 0,
+   "false": 21,
+   "erosive": 953,
+   "ratio": 0.022035676810073453
+  }
+ }
+}

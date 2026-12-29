@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this note or code, please cite it as below. Licences differ by file; see LICENSE."
+title: "Replacing 6.35 mm in 15 min with 8.47 mm in 20 min on 10-minute rain data: what is missed"
+authors:
+  - family-names: "Sato"
+    given-names: "Kenji"
+    affiliation: "phase-shift-research (independent)"
+version: "3"
+keywords:
+  - "rainfall erosivity"
+  - "temporal resolution"

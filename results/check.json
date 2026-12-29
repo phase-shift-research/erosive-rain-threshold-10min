@@ -1,0 +1,23 @@
+{
+ "diff": {},
+ "certificates": {
+  "witness": 325,
+  "cycle": 82
+ },
+ "tally": {
+  "events": 9079,
+  "small": 7620,
+  "conf_out": 7213,
+  "T_small": 256,
+  "P_small": 90,
+  "eros_true": 1715,
+  "ind_T": 174,
+  "miss_sure": 36,
+  "miss_actual": 166,
+  "false_actual": 0,
+  "total_gt": 1459,
+  "indet": 325,
+  "excluded": 16,
+  "conf_in": 82
+ }
+}
